@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorithmes en JavaScript</title>
+    <link rel="stylesheet" href="algoJs3.css">
+    <script src="algoJs3.js" defer></script>
+</head>
+<body>
+    <div class="container" id="creationCompte">
+        <h1>Créer un compte</h1>
+        <label for="nom1">Nom d'utilisateur :</label>
+        <input type="text" id="nom1" />
+        <label for="mdp1">Mot de passe :</label>
+        <input type="password" id="mdp1" />
+        <button id="creerCompte">Créer le compte</button>
+        <div class="message"></div>
+        <button class="connexion" id="connexion1">Connectez-vous</button>
+
+    </div>
+
+
+    <div class="container" id="connection" style="display:none;">
+        <h1>Connexion au compte</h1>
+        <label for="nom">Nom d'utilisateur :</label>
+        <input type="text" id="nom" />
+        <label for="mdp">Mot de passe :</label>
+        <input type="password" id="mdp" />
+        <div class="message"></div>
+        <button class="connexion" id="connexion2">Connexion</button>
+        
+    </div>
+
+    <div class="container" id="bienvenue" style="display:none;" >
+        <h1>Bienvenue !</h1>
+        <p></p>
+    </div>
+
+</body>
+</html>
